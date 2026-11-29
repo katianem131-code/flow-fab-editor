@@ -7,8 +7,8 @@ export function BrandLogo({ className }: { className?: string }) {
     <img
       src={logo}
       alt="ModelFlow"
-      width={960}
-      height={178}
+      width={1485}
+      height={251}
       className={cn("h-auto w-44 shrink-0 object-contain", className)}
       decoding="async"
     />
