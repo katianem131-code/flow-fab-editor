@@ -7,9 +7,9 @@ import { useBilling } from "@/hooks/useBilling";
 export const Route = createFileRoute("/planos")({
   head: () => ({
     meta: [
-      { title: "Planos e créditos — LabRemix" },
-      { name: "description", content: "Escolha seu plano LabRemix e compre créditos extras para processar mais vídeos." },
-      { property: "og:title", content: "Planos e créditos — LabRemix" },
+      { title: "Planos e créditos — ModelFlow" },
+      { name: "description", content: "Escolha seu plano ModelFlow e compre créditos extras para processar mais vídeos." },
+      { property: "og:title", content: "Planos e créditos — ModelFlow" },
       { property: "og:description", content: "Planos mensais com créditos inclusos e pacotes extras." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

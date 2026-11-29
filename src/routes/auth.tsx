@@ -1,6 +1,6 @@
 import { createFileRoute, useNavigate, Link } from "@tanstack/react-router";
 import { useEffect, useState, type FormEvent } from "react";
-import { Scissors } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
@@ -12,10 +12,10 @@ import { Label } from "@/components/ui/label";
 export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
-      { title: "Entrar — LabRemix" },
-      { name: "description", content: "Acesse sua conta LabRemix ou crie uma nova para salvar seus lotes e agendamentos." },
-      { property: "og:title", content: "Entrar — LabRemix" },
-      { property: "og:description", content: "Acesse ou crie sua conta LabRemix." },
+      { title: "Entrar — ModelFlow" },
+      { name: "description", content: "Acesse sua conta ModelFlow ou crie uma nova para salvar seus lotes e agendamentos." },
+      { property: "og:title", content: "Entrar — ModelFlow" },
+      { property: "og:description", content: "Acesse ou crie sua conta ModelFlow." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
@@ -83,11 +83,8 @@ function AuthPage() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="w-full max-w-sm rounded-xl border border-border bg-card p-6 shadow-lg">
-        <Link to="/" className="mb-6 flex items-center gap-2">
-          <span className="grid h-9 w-9 place-items-center rounded-md bg-primary text-primary-foreground">
-            <Scissors className="h-4 w-4" />
-          </span>
-          <span className="font-semibold">LabRemix</span>
+        <Link to="/" aria-label="ModelFlow — Projetos" className="mb-6 flex items-center">
+          <BrandLogo className="w-60 max-w-full" />
         </Link>
         <h1 className="mb-4 text-xl font-semibold">{title}</h1>
         <form onSubmit={submit} className="space-y-3">

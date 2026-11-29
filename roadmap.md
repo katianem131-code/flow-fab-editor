@@ -21,3 +21,7 @@
 - [x] Add a simple carousel editor with replaceable photo backgrounds and independent text/stripe layers.
 - [x] Support adding, duplicating, deleting and reordering carousel slides, with local draft recovery.
 - [x] Save rendered slides back to the batch and verify individual/ZIP downloads and scheduling drafts on desktop and mobile.
+
+- [x] Atualizar identidade visível para ModelFlow, preservando integrações e dados locais.
+- [x] Criar duas propostas de logo, aplicar uma versão legível e atualizar favicon.
+- [x] Verificar identidade no login e nas páginas legais no computador e celular sem publicar; menus autenticados não conferidos porque o banco externo não permite sessão de teste.

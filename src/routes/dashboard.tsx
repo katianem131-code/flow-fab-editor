@@ -8,10 +8,10 @@ import { loadBatches, type BatchRecord } from "@/lib/editor/batches";
 export const Route = createFileRoute("/dashboard")({
   head: () => ({
     meta: [
-      { title: "Dashboard — LabRemix" },
+      { title: "Dashboard — ModelFlow" },
       { name: "description", content: "Veja suas quantidades de vídeos, lotes, posts agendados, contas e créditos." },
-      { property: "og:title", content: "Dashboard de Produção — LabRemix" },
-      { property: "og:description", content: "Visão geral da sua produção de conteúdo no LabRemix." },
+      { property: "og:title", content: "Dashboard de Produção — ModelFlow" },
+      { property: "og:description", content: "Visão geral da sua produção de conteúdo no ModelFlow." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

@@ -26,9 +26,9 @@ import { VideoReversePanel } from "@/components/editor/VideoReversePanel";
 export const Route = createFileRoute("/analise")({
   head: () => ({
     meta: [
-      { title: "Análise da IA — LabRemix" },
-      { name: "description", content: "Envie seus lotes de vídeos e imagens para análise inteligente no LabRemix." },
-      { property: "og:title", content: "Análise da IA — LabRemix" },
+      { title: "Análise da IA — ModelFlow" },
+      { name: "description", content: "Envie seus lotes de vídeos e imagens para análise inteligente no ModelFlow." },
+      { property: "og:title", content: "Análise da IA — ModelFlow" },
       { property: "og:description", content: "Análise inteligente dos seus lotes de conteúdo." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

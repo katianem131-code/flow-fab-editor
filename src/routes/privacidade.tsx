@@ -2,18 +2,18 @@ import { createFileRoute } from "@tanstack/react-router";
 import { LegalContact, LegalLayout, LegalSection } from "@/components/legal/LegalLayout";
 
 export const Route = createFileRoute("/privacidade")({
-  head: () => ({ meta: [{ title: "Política de Privacidade — LabRemix" }, { name: "description", content: "Saiba como o LabRemix trata dados de cadastro, mídias e conexões com o Instagram e como solicitar sua exclusão." }] }),
+  head: () => ({ meta: [{ title: "Política de Privacidade — ModelFlow" }, { name: "description", content: "Saiba como o ModelFlow trata dados de cadastro, mídias e conexões com o Instagram e como solicitar sua exclusão." }, { property: "og:title", content: "Política de Privacidade — ModelFlow" }, { property: "og:description", content: "Saiba como o ModelFlow trata dados de cadastro, mídias e conexões com o Instagram e como solicitar sua exclusão." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }] }),
   component: PrivacyPage,
 });
 
 function PrivacyPage() {
   return (
-    <LegalLayout title="Política de Privacidade" intro="Esta política explica o tratamento de dados ao usar o LabRemix para editar mídias, utilizar recursos de inteligência artificial e agendar publicações nas contas que você autorizar.">
+    <LegalLayout title="Política de Privacidade" intro="Esta política explica o tratamento de dados ao usar o ModelFlow para editar mídias, utilizar recursos de inteligência artificial e agendar publicações nas contas que você autorizar.">
       <LegalSection title="1. Responsável e contato"><LegalContact /></LegalSection>
       <LegalSection title="2. Dados utilizados e finalidades">
         <p><strong>Cadastro e acesso:</strong> nome informado, e-mail e dados de autenticação, para criar e manter sua conta, recuperar o acesso e proteger sessões.</p>
         <p><strong>Projetos e publicações:</strong> vídeos, imagens, nomes de arquivos, textos, legendas, configurações de edição, contas de destino, horários e resultados de publicação, para salvar projetos, sincronizar mídias e executar os agendamentos solicitados.</p>
-        <p><strong>Conexão com a Meta:</strong> identificadores e informações das Páginas e contas profissionais autorizadas, nome de usuário, foto de perfil, permissões e credenciais de acesso retornadas pela Meta, para identificar suas contas e publicar o conteúdo selecionado. As credenciais dessa integração são tratadas no servidor e não são exibidas ao navegador. O LabRemix não solicita sua senha do Facebook ou Instagram.</p>
+        <p><strong>Conexão com a Meta:</strong> identificadores e informações das Páginas e contas profissionais autorizadas, nome de usuário, foto de perfil, permissões e credenciais de acesso retornadas pela Meta, para identificar suas contas e publicar o conteúdo selecionado. As credenciais dessa integração são tratadas no servidor e não são exibidas ao navegador. O ModelFlow não solicita sua senha do Facebook ou Instagram.</p>
         <p><strong>Planos e operação:</strong> e-mail do comprador, plano, saldo de créditos, identificadores e situação de transações recebidos do serviço de pagamento, para liberar recursos e conciliar compras e reembolsos. Também são tratados registros técnicos necessários para investigar falhas e manter o serviço.</p>
       </LegalSection>
       <LegalSection title="3. Onde os dados são tratados">
@@ -32,7 +32,7 @@ function PrivacyPage() {
       <LegalSection title="6. Conservação e seus pedidos">
         <p>Os dados são mantidos enquanto necessários para prestar o serviço e atender às finalidades descritas. Após um pedido de exclusão, eventuais registros cuja conservação seja necessária para obrigações aplicáveis, segurança ou exercício de direitos podem ser preservados pelo período necessário, com informação sobre a limitação quando cabível. Cópias de segurança podem seguir o ciclo de retenção do provedor.</p>
         <p>Você pode solicitar informações sobre seus dados, acesso, correção, exclusão e esclarecimentos sobre o tratamento pelo contato indicado nesta política. Poderemos confirmar sua identidade de maneira proporcional ao pedido. Não envie senhas ou tokens.</p>
-        <p>Consulte <a className="underline" href="/exclusao-de-dados">como solicitar exclusão de dados e revogar a conexão</a>. Desconectar uma conta não equivale a excluir toda a conta LabRemix nem remove publicações já feitas no Instagram.</p>
+        <p>Consulte <a className="underline" href="/exclusao-de-dados">como solicitar exclusão de dados e revogar a conexão</a>. Desconectar uma conta não equivale a excluir toda a conta ModelFlow nem remove publicações já feitas no Instagram.</p>
       </LegalSection>
       <LegalSection title="7. Alterações">
         <p>Esta política pode ser atualizada para acompanhar mudanças no serviço. A data no início indica a versão vigente. Alterações relevantes serão informadas pelos canais do serviço.</p>

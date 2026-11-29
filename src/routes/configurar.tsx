@@ -19,9 +19,9 @@ import {
 export const Route = createFileRoute("/configurar")({
   head: () => ({
     meta: [
-      { title: "Configurar — LabRemix" },
-      { name: "description", content: "Gerencie suas contas do Instagram, templates padrão e logos no LabRemix." },
-      { property: "og:title", content: "Configurar — LabRemix" },
+      { title: "Configurar — ModelFlow" },
+      { name: "description", content: "Gerencie suas contas do Instagram, templates padrão e logos no ModelFlow." },
+      { property: "og:title", content: "Configurar — ModelFlow" },
       { property: "og:description", content: "Contas, templates e logos em um só lugar." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

@@ -62,16 +62,16 @@ function ImportServiceSettings() {
 export const Route = createFileRoute("/admin")({
   head: () => ({
     meta: [
-      { title: "Painel administrativo — LabRemix" },
+      { title: "Painel administrativo — ModelFlow" },
       {
         name: "description",
         content:
-          "Configure chaves de API de IA externas (OpenAI, Gemini ou endpoint próprio) usadas para gerar títulos e transcrever áudio no LabRemix.",
+          "Configure chaves de API de IA externas (OpenAI, Gemini ou endpoint próprio) usadas para gerar títulos e transcrever áudio no ModelFlow.",
       },
-      { property: "og:title", content: "Painel administrativo — LabRemix" },
+      { property: "og:title", content: "Painel administrativo — ModelFlow" },
       {
         property: "og:description",
-        content: "Gerencie provedores de IA e chaves de API do seu editor LabRemix.",
+        content: "Gerencie provedores de IA e chaves de API do seu editor ModelFlow.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -5,13 +5,13 @@ import { BatchEntry } from "@/components/editor/BatchEntry";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "LabRemix — Remix inteligente. Resultado original." },
+      { title: "Projetos — ModelFlow" },
       {
         name: "description",
         content:
           "Edite até 50 vídeos em lote direto no navegador: bordas, zoom e proporção. Sem instalação. Sem servidor.",
       },
-      { property: "og:title", content: "LabRemix — Editor de vídeos em lote" },
+      { property: "og:title", content: "Projetos — ModelFlow" },
       {
         property: "og:description",
         content:

@@ -9,13 +9,13 @@ import { ProcessBar } from "@/components/editor/ProcessBar";
 export const Route = createFileRoute("/editor")({
   head: () => ({
     meta: [
-      { title: "Editor em lote — LabRemix" },
+      { title: "Editor em lote — ModelFlow" },
       {
         name: "description",
         content:
           "Edite até 50 vídeos em lote no navegador: bordas, zoom e proporção. Sem instalação, sem upload para servidor.",
       },
-      { property: "og:title", content: "Editor em lote — LabRemix" },
+      { property: "og:title", content: "Editor em lote — ModelFlow" },
       {
         property: "og:description",
         content:

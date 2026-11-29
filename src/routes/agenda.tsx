@@ -17,15 +17,15 @@ import {
 export const Route = createFileRoute("/agenda")({
   head: () => ({
     meta: [
-      { title: "Agenda de posts — LabRemix" },
+      { title: "Agenda de posts — ModelFlow" },
       {
         name: "description",
         content: "Acompanhe, ajuste e gerencie as publicações agendadas no Instagram.",
       },
-      { property: "og:title", content: "Agenda de posts — LabRemix" },
+      { property: "og:title", content: "Agenda de posts — ModelFlow" },
       {
         property: "og:description",
-        content: "Central de agendamento e publicação em massa do LabRemix.",
+        content: "Central de agendamento e publicação em massa do ModelFlow.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

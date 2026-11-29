@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export const LEGAL_CONTACT = "brasmon@hotmail.com";
 export const LEGAL_OWNER = "Enoque Marques dos Santos";
@@ -14,7 +15,7 @@ export function LegalLinks() {
 }
 
 export function LegalContact() {
-  return <p>Responsável pelo LabRemix: {LEGAL_OWNER}. Contato: <a className="underline" href={`mailto:${LEGAL_CONTACT}`}>{LEGAL_CONTACT}</a>.</p>;
+  return <p>Responsável pelo ModelFlow: {LEGAL_OWNER}. Contato: <a className="underline" href={`mailto:${LEGAL_CONTACT}`}>{LEGAL_CONTACT}</a>.</p>;
 }
 
 export function LegalSection({ title, children }: { title: string; children: ReactNode }) {
@@ -26,7 +27,7 @@ export function LegalLayout({ title, intro, children }: { title: string; intro: 
     <div className="min-h-screen bg-background text-foreground">
       <header className="border-b border-border px-4 py-5">
         <div className="mx-auto flex max-w-3xl flex-wrap items-center justify-between gap-4">
-          <a href="/" className="text-lg font-semibold">LabRemix</a>
+          <a href="/" aria-label="ModelFlow — Projetos"><BrandLogo className="w-48" /></a>
           <a href="/auth" className="text-sm underline underline-offset-4">Acessar aplicativo</a>
         </div>
       </header>

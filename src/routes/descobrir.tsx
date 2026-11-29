@@ -11,10 +11,10 @@ import { useEditor } from "@/lib/editor/store";
 export const Route = createFileRoute("/descobrir")({
   head: () => ({
     meta: [
-      { title: "Descobrir virais — LabRemix" },
+      { title: "Descobrir virais — ModelFlow" },
       { name: "description", content: "Encontre Reels com mais visualizações por perfil ou hashtag e extraia headlines dos comentários." },
-      { property: "og:title", content: "Descobrir virais — LabRemix" },
-      { property: "og:description", content: "Pesquise Reels virais e leve direto para o editor LabRemix." },
+      { property: "og:title", content: "Descobrir virais — ModelFlow" },
+      { property: "og:description", content: "Pesquise Reels virais e leve direto para o editor ModelFlow." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

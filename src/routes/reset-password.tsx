@@ -9,10 +9,10 @@ import { Label } from "@/components/ui/label";
 export const Route = createFileRoute("/reset-password")({
   head: () => ({
     meta: [
-      { title: "Nova senha — LabRemix" },
-      { name: "description", content: "Defina uma nova senha para sua conta LabRemix." },
-      { property: "og:title", content: "Nova senha — LabRemix" },
-      { property: "og:description", content: "Redefina sua senha LabRemix." },
+      { title: "Nova senha — ModelFlow" },
+      { name: "description", content: "Defina uma nova senha para sua conta ModelFlow." },
+      { property: "og:title", content: "Nova senha — ModelFlow" },
+      { property: "og:description", content: "Redefina sua senha ModelFlow." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

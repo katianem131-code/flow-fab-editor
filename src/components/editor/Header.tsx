@@ -11,6 +11,7 @@ import {
   Scissors,
   Settings,
 } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 import { UserMenu } from "./UserMenu";
 import { CreditsBadge } from "./CreditsBadge";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -43,14 +44,8 @@ const FOOT: Item[] = [
 
 function Logo() {
   return (
-    <Link to="/" className="flex items-center gap-2">
-      <span className="grid h-8 w-8 place-items-center rounded-md bg-primary text-primary-foreground">
-        <Scissors className="h-4 w-4" />
-      </span>
-      <div className="flex flex-col leading-tight">
-        <span className="text-sm font-semibold tracking-tight">LabRemix</span>
-        <span className="text-[10px] text-muted-foreground">Remix inteligente.</span>
-      </div>
+    <Link to="/" aria-label="ModelFlow — Projetos" className="flex min-w-0 items-center">
+      <BrandLogo />
     </Link>
   );
 }

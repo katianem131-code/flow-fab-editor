@@ -81,19 +81,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "LabRemix — Remix inteligente. Resultado original." },
+      { title: "ModelFlow — Criação de conteúdo" },
       {
         name: "description",
         content:
           "Editor de vídeos em lote no navegador. Bordas, zoom e proporção para até 50 vídeos.",
       },
-      { name: "author", content: "LabRemix" },
+      { name: "author", content: "ModelFlow" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {

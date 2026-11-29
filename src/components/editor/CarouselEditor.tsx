@@ -194,7 +194,7 @@ export function CarouselEditor() {
       }
       const zip = await zipBlobs(
         entries,
-        "Carrossel editado no LabRemix. Slides exportados em PNG, 1080 px.\n",
+        "Carrossel editado no ModelFlow. Slides exportados em PNG, 1080 px.\n",
       );
       await deliverFile(zip, `${safeFilename(project.batchName || "carrossel")}-editado.zip`);
     } catch {
