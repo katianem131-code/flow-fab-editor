@@ -474,6 +474,17 @@ function Video1PropertiesPanel({ borders, onChange, splitMode }: {
       <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
         <Film className="h-4 w-4 text-primary" /> Vídeo 1 (principal)
       </div>
+      <div className="space-y-2">
+        <div className="text-[10px] uppercase font-semibold text-muted-foreground">Ajuste na caixa</div>
+        <div className="flex gap-2">
+          {(["cover", "contain"] as const).map((fit) => (
+            <button key={fit} type="button" onClick={() => set({ fit })}
+              className={`flex-1 rounded-md border px-2 py-1.5 text-[11px] ${(borders.fit ?? "cover") === fit ? "border-primary bg-primary/10 text-primary" : "border-zinc-700 text-muted-foreground"}`}>
+              {fit === "cover" ? "Preencher" : "Ajustar (vídeo inteiro)"}
+            </button>
+          ))}
+        </div>
+      </div>
       <MediaFramingControls zoom={borders.zoom} posX={borders.posX} posY={borders.posY} onChange={set} />
       <div className="space-y-3">
         <div className="text-[10px] uppercase font-semibold text-muted-foreground">Esticar</div>
@@ -956,6 +967,7 @@ export function TemplateStudioDialog({ open, onClose, templateToEdit, onSaved }:
   const headlineEl = <>{shownHeadlines.map(renderHeadline)}</>;
 
   const v1Style: React.CSSProperties = {
+    objectFit: borders.fit ?? "cover",
     objectPosition: `${borders.posX}% ${borders.posY}%`,
     transform: `scale(${(borders.zoom / 100) * (borders.stretchX / 100)}, ${(borders.zoom / 100) * (borders.stretchY / 100)})`,
     transformOrigin: `${borders.posX}% ${borders.posY}%`,

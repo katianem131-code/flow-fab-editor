@@ -257,7 +257,7 @@ export function PreviewStage() {
                 src={src}
                 className="h-full w-full object-cover pointer-events-none"
                 style={{
-                  objectFit: "cover",
+                  objectFit: b.fit ?? "cover",
                   objectPosition: `${isMirrored ? 100 - b.posX : b.posX}% ${b.posY}%`,
                   transform: `${isMirrored ? "scaleX(-1) " : ""}scale(${zoom * ((b.stretchX ?? 100) / 100)}, ${zoom * ((b.stretchY ?? 100) / 100)})`,
                   transformOrigin: `${isMirrored ? 100 - b.posX : b.posX}% ${b.posY}%`,
@@ -363,7 +363,7 @@ export function PreviewStage() {
               src={src}
               className="h-full w-full object-cover pointer-events-none"
               style={{
-                objectFit: "cover",
+                objectFit: b.fit ?? "cover",
                 objectPosition: `${isMirrored ? 100 - b.posX : b.posX}% ${b.posY}%`,
                 transform: `${isMirrored ? "scaleX(-1) " : ""}scale(${zoom * ((b.stretchX ?? 100) / 100)}, ${zoom * ((b.stretchY ?? 100) / 100)})`,
                 transformOrigin: `${isMirrored ? 100 - b.posX : b.posX}% ${b.posY}%`,

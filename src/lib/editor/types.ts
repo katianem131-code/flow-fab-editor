@@ -44,6 +44,8 @@ export interface BorderSettings {
   /** Non-uniform stretch of the video, % (100 = original aspect). */
   stretchX: number;
   stretchY: number;
+  /** How the video sits in its box: cover fills (may crop), contain shrinks to show it whole. */
+  fit?: "cover" | "contain";
   /** Mídia secundária para templates com 2 vídeos ou imagem (ex: gameplay / satisfatório) */
   secondMedia?: SecondMediaSettings;
 }
@@ -60,6 +62,7 @@ export const DEFAULT_BORDERS: BorderSettings = {
   borderRight: 0,
   stretchX: 100,
   stretchY: 100,
+  fit: "cover",
 };
 
 export type TextPosition =
