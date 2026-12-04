@@ -17,7 +17,7 @@ export type Database = {
       batches: {
         Row: {
           created_at: string
-          details: Json
+          details: NonNullable<Json>
           id: string
           item_count: number
           name: string
@@ -25,9 +25,10 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          details?: Json
+          details?: NonNullable<Json>
           id?: string
           item_count?: number
           name: string
@@ -37,7 +38,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          details?: Json
+          details?: NonNullable<Json>
           id?: string
           item_count?: number
           name?: string
@@ -57,6 +58,7 @@ export type Database = {
           kind: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -90,6 +92,7 @@ export type Database = {
           user_id: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -132,6 +135,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id: string
           attempts?: number
@@ -189,6 +193,7 @@ export type Database = {
           token_kind: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           access_token: string
           account_id: string
@@ -228,6 +233,7 @@ export type Database = {
           session_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           binding_hash?: string | null
           created_at?: string
@@ -258,6 +264,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -280,7 +287,7 @@ export type Database = {
           caption: string | null
           created_at: string
           creation_id: string | null
-          details: Json
+          details: NonNullable<Json>
           error_message: string | null
           format: string
           id: string
@@ -296,12 +303,13 @@ export type Database = {
           user_id: string
           video_id: string | null
         }
+        ComputedFields: never
         Insert: {
           account_username?: string | null
           caption?: string | null
           created_at?: string
           creation_id?: string | null
-          details?: Json
+          details?: NonNullable<Json>
           error_message?: string | null
           format?: string
           id?: string
@@ -322,7 +330,7 @@ export type Database = {
           caption?: string | null
           created_at?: string
           creation_id?: string | null
-          details?: Json
+          details?: NonNullable<Json>
           error_message?: string | null
           format?: string
           id?: string
@@ -366,6 +374,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           credits_balance?: number
@@ -395,7 +404,7 @@ export type Database = {
           duration: number | null
           id: string
           original_name: string | null
-          settings: Json
+          settings: NonNullable<Json>
           size_bytes: number | null
           status: string
           storage_path: string | null
@@ -404,13 +413,14 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           batch_id?: string | null
           created_at?: string
           duration?: number | null
           id?: string
           original_name?: string | null
-          settings?: Json
+          settings?: NonNullable<Json>
           size_bytes?: number | null
           status?: string
           storage_path?: string | null
@@ -425,7 +435,7 @@ export type Database = {
           duration?: number | null
           id?: string
           original_name?: string | null
-          settings?: Json
+          settings?: NonNullable<Json>
           size_bytes?: number | null
           status?: string
           storage_path?: string | null
@@ -466,7 +476,7 @@ export type Database = {
           caption: string | null
           created_at: string
           creation_id: string | null
-          details: Json
+          details: NonNullable<Json>
           error_message: string | null
           format: string
           id: string
