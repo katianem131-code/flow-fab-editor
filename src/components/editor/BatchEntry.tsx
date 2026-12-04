@@ -613,7 +613,7 @@ export function BatchEntry() {
         >
           <Link2 className="h-8 w-8 text-primary" />
           <span className="font-semibold">Importar por link</span>
-          <span className="text-xs text-muted-foreground">Postagens do Instagram, TikTok, YouTube…</span>
+          <span className="text-xs text-muted-foreground">Postagens do Instagram, TikTok, YouTube, Pinterest…</span>
         </button>
         <input ref={inputRef} type="file" multiple accept={ACCEPT} hidden onChange={(e) => handleFiles(e.target.files)} />
       </div>

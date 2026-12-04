@@ -179,7 +179,7 @@ export function LinkImportDialog({
               value={text}
               onChange={(event) => setText(event.target.value)}
               rows={6}
-              placeholder={"Um link por linha\nhttps://www.instagram.com/p/carrossel/...\nhttps://www.instagram.com/reel/..."}
+              placeholder={"Um link por linha\nhttps://www.instagram.com/p/carrossel/...\nhttps://www.instagram.com/reel/...\nhttps://www.pinterest.com/pin/..."}
               className="w-full rounded-md border border-border bg-background p-2 text-xs focus:border-primary focus:outline-none"
             />
             {links.length > 0 && (

@@ -21,7 +21,8 @@ function ImportServiceSettings() {
     <section className="rounded-xl border border-border bg-surface/60 p-5">
       <h2 className="mb-1 text-sm font-semibold">Importação por link / perfil</h2>
       <p className="mb-4 text-[11px] text-muted-foreground">
-        Serviço usado para baixar vídeos do Instagram, TikTok e YouTube.
+        Serviço usado para baixar vídeos do Instagram, TikTok e YouTube. Pins de imagem do Pinterest são
+        obtidos direto do Pinterest.
       </p>
       <div className="space-y-3">
         <label className="block text-[11px]">

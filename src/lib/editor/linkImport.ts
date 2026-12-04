@@ -1,7 +1,7 @@
 import { strFromU8, unzipSync } from "fflate";
 import { mediaKind, type MediaKind, type MediaSource } from "./media";
 
-export type Platform = "instagram" | "tiktok" | "youtube" | "direct" | "unknown";
+export type Platform = "instagram" | "tiktok" | "youtube" | "pinterest" | "direct" | "unknown";
 
 export interface ImportedMediaFile {
   file: File;
@@ -25,6 +25,7 @@ export function detectPlatform(url: string): Platform {
   if (/instagram\.com\/(reel|reels|p|tv)\//.test(u)) return "instagram";
   if (/tiktok\.com\//.test(u)) return "tiktok";
   if (/(youtube\.com\/shorts\/|youtu\.be\/|youtube\.com\/watch)/.test(u)) return "youtube";
+  if (/pinterest\.[a-z.]+\/pin\/\d/.test(u) || /^https?:\/\/pin\.it\//.test(u)) return "pinterest";
   if (/^https?:\/\/.+\.(mp4|mov|webm|jpe?g|png|webp)(\?.*)?$/.test(u)) return "direct";
   return "unknown";
 }
@@ -51,6 +52,7 @@ export const PLATFORM_LABEL: Record<Platform, string> = {
   instagram: "Instagram",
   tiktok: "TikTok",
   youtube: "YouTube",
+  pinterest: "Pinterest",
   direct: "Arquivo",
   unknown: "Inválido",
 };
